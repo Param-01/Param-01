@@ -12,6 +12,8 @@
 
 - 📄 Know about my experiences **[https://drive.google.com/file/d/1tEB7IduYndMpLw5l0FK7CF-YLTjlTnv_](https://drive.google.com/file/d/1tEB7IduYndMpLw5l0FK7CF-YLTjlTnv_)**
 
+- ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=Param-01)
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/https://github.com/Param-01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="https://github.com/Param-01" height="30" width="40" /></a>
