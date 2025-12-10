@@ -1,10 +1,8 @@
-# Hi 👋, I'm Param
+# Hi 👋, I'm Param Mehta
 
-### Mehta
+- 🔭 I'm currently working as **Full Stack Software Engineer**
 
-- 🔭 I'm currently working on **full stack project**
-
-- 🌱 I'm currently learning **AI**
+- 🌱 I'm currently learning **how to make chatbots**
 
 - 👯 I'm looking to collaborate on **open souce projects**
 
